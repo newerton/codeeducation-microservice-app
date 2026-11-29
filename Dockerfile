@@ -1,4 +1,4 @@
-FROM php:7.4.16-fpm-alpine
+FROM php:8.5.13-fpm-alpine
 RUN apk add --no-cache openssl \
   bash \
   mysql-client \
